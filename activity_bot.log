@@ -981,3 +981,48 @@
 2026-12-24 04:45:50,027 - ActivityBot - INFO - Willbill6272 has been inactive for 87 days (threshold: 90)
 2026-12-24 04:45:51,826 - ActivityBot - INFO - Successfully updated Test Wiki:Activity reports page
 2026-12-24 04:45:51,826 - ActivityBot - INFO - ActivityBot execution completed. Actions taken: 1 rights removals
+2026-12-25 04:29:35,572 - ActivityBot - INFO - Starting ActivityBot execution
+2026-12-25 04:29:36,740 - ActivityBot - INFO - Obtained login token
+2026-12-25 04:29:37,480 - ActivityBot - INFO - Successfully logged in as Inactivity Bot
+2026-12-25 04:29:38,142 - ActivityBot - INFO - Obtained csrf token
+2026-12-25 04:29:38,829 - ActivityBot - INFO - Obtained userrights token
+2026-12-25 04:29:39,514 - ActivityBot - INFO - Found 18 users in group 'sysop' (after exclusions)
+2026-12-25 04:29:40,269 - ActivityBot - INFO - Found 15 users in group 'bureaucrat' (after exclusions)
+2026-12-25 04:29:40,269 - ActivityBot - INFO - Checking activity for .sh1eldo7 (groups: sysop, bureaucrat)
+2026-12-25 04:29:41,656 - ActivityBot - INFO - .sh1eldo7 has been inactive for 89 days (threshold: 90)
+2026-12-25 04:29:41,656 - ActivityBot - INFO - Checking activity for AM (groups: sysop, bureaucrat)
+2026-12-25 04:29:43,013 - ActivityBot - INFO - AM has been inactive for 7 days (threshold: 90)
+2026-12-25 04:29:43,013 - ActivityBot - INFO - Checking activity for AlPaD (groups: sysop, bureaucrat)
+2026-12-25 04:29:44,373 - ActivityBot - INFO - AlPaD has been inactive for 47 days (threshold: 90)
+2026-12-25 04:29:44,373 - ActivityBot - INFO - Checking activity for Ameisenigel (groups: sysop, bureaucrat)
+2026-12-25 04:29:45,695 - ActivityBot - INFO - Ameisenigel has been inactive for 20 days (threshold: 90)
+2026-12-25 04:29:45,695 - ActivityBot - INFO - Checking activity for Bosco (groups: sysop, bureaucrat)
+2026-12-25 04:29:47,059 - ActivityBot - INFO - Bosco has been inactive for 5 days (threshold: 90)
+2026-12-25 04:29:47,059 - ActivityBot - INFO - Checking activity for Bosco-bot (groups: sysop)
+2026-12-25 04:29:48,421 - ActivityBot - INFO - Bosco-bot has been inactive for 6 days (threshold: 90)
+2026-12-25 04:29:48,421 - ActivityBot - INFO - Checking activity for Codename Noreste (groups: sysop, bureaucrat)
+2026-12-25 04:29:49,803 - ActivityBot - INFO - Codename Noreste has been inactive for 24 days (threshold: 90)
+2026-12-25 04:29:49,803 - ActivityBot - INFO - Checking activity for DarkMatterMan4500 (groups: sysop)
+2026-12-25 04:29:51,162 - ActivityBot - INFO - DarkMatterMan4500 has been inactive for 32 days (threshold: 90)
+2026-12-25 04:29:51,162 - ActivityBot - INFO - Checking activity for Dravya Shah (groups: sysop, bureaucrat)
+2026-12-25 04:29:52,517 - ActivityBot - INFO - Dravya Shah has been inactive for 78 days (threshold: 90)
+2026-12-25 04:29:52,517 - ActivityBot - INFO - Checking activity for ElectroTiel (groups: sysop)
+2026-12-25 04:29:53,862 - ActivityBot - INFO - ElectroTiel has been inactive for 6 days (threshold: 90)
+2026-12-25 04:29:53,862 - ActivityBot - INFO - Checking activity for Euphoria (groups: sysop, bureaucrat)
+2026-12-25 04:29:55,249 - ActivityBot - INFO - Euphoria has been inactive for 21 days (threshold: 90)
+2026-12-25 04:29:55,249 - ActivityBot - INFO - Checking activity for Inactivity Bot (groups: sysop, bureaucrat)
+2026-12-25 04:29:55,249 - ActivityBot - INFO - Skipping excluded user: Inactivity Bot
+2026-12-25 04:29:55,249 - ActivityBot - INFO - Checking activity for Peterxy (groups: sysop, bureaucrat)
+2026-12-25 04:29:56,637 - ActivityBot - INFO - Peterxy has been inactive for 6 days (threshold: 90)
+2026-12-25 04:29:56,638 - ActivityBot - INFO - Checking activity for Quaille (groups: sysop, bureaucrat)
+2026-12-25 04:29:57,905 - ActivityBot - INFO - Quaille has been inactive for 31 days (threshold: 90)
+2026-12-25 04:29:57,906 - ActivityBot - INFO - Checking activity for Shabe (groups: sysop, bureaucrat)
+2026-12-25 04:29:59,270 - ActivityBot - INFO - Shabe has been inactive for 23 days (threshold: 90)
+2026-12-25 04:29:59,270 - ActivityBot - INFO - Checking activity for Sidrat al-Muntaha (groups: sysop, bureaucrat)
+2026-12-25 04:30:00,657 - ActivityBot - INFO - Sidrat al-Muntaha has been inactive for 82 days (threshold: 90)
+2026-12-25 04:30:00,657 - ActivityBot - INFO - Checking activity for Whyiseverythingalreadyused (groups: sysop, bureaucrat)
+2026-12-25 04:30:02,035 - ActivityBot - INFO - Whyiseverythingalreadyused has been inactive for 17 days (threshold: 90)
+2026-12-25 04:30:02,035 - ActivityBot - INFO - Checking activity for Willbill6272 (groups: sysop, bureaucrat)
+2026-12-25 04:30:03,389 - ActivityBot - INFO - Willbill6272 has been inactive for 88 days (threshold: 90)
+2026-12-25 04:30:03,389 - ActivityBot - INFO - No actions to report today
+2026-12-25 04:30:03,389 - ActivityBot - INFO - ActivityBot execution completed. Actions taken: 0 rights removals
