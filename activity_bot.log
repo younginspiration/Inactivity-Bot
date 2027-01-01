@@ -1208,3 +1208,7 @@
 2026-12-31 04:53:43,913 - ActivityBot - ERROR - API request error: 403 Client Error: Forbidden for url: https://testwiki.wiki/api.php?action=query&meta=tokens&format=json&type=login
 2026-12-31 04:53:43,913 - ActivityBot - ERROR - Failed to get login token
 2026-12-31 04:53:43,913 - ActivityBot - ERROR - Failed to login, aborting execution
+2027-01-01 05:13:05,431 - ActivityBot - INFO - Starting ActivityBot execution
+2027-01-01 05:13:05,999 - ActivityBot - ERROR - API request error: 403 Client Error: Forbidden for url: https://testwiki.wiki/api.php?action=query&meta=tokens&format=json&type=login
+2027-01-01 05:13:05,999 - ActivityBot - ERROR - Failed to get login token
+2027-01-01 05:13:05,999 - ActivityBot - ERROR - Failed to login, aborting execution
